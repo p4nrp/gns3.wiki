@@ -1,0 +1,4 @@
+if youre using vmware of virtual box you can go to the network settings and change the network to bridge adapter which will use the network adapter that you have either a wifi adapter or lan adapter. after savinf the changes, if you start the gns3 vm again it will receive an ip almost simillar to your network ip. 
+
+
+stop gns3 vm. >> network settings >> change to bridge adapter >> start gns3 vm >> see theres an ip
