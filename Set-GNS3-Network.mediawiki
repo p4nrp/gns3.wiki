@@ -5,4 +5,4 @@ stop gns3 vm. >> network settings >> change to bridge adapter >> start gns3 vm >
 
 
 Source
-* https://gns3.com/network-between-gns-and-vm-doesnt-work
+* https://gns3.com/network-between-gns-and-vm-doesnt-work/
