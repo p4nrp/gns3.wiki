@@ -2,3 +2,7 @@ if youre using vmware of virtual box you can go to the network settings and chan
 
 
 stop gns3 vm. >> network settings >> change to bridge adapter >> start gns3 vm >> see theres an ip
+
+
+Source
+* https://gns3.com/network-between-gns-and-vm-doesnt-work
